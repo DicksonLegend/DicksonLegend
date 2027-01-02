@@ -12,9 +12,9 @@ IMAGES = pathlib.Path(__file__).parent.parent / "images"
 
 # Madras check colours: indigo, leaf, madder, turmeric.
 THEMES = {
-    "light": dict(ink="#1c1f4a", soft="#5a5d80", bare="#e3dfee", warp0="#d3cee4",
+    "light": dict(steel="#c9cfe6", ink="#1c1f4a", soft="#5a5d80", bare="#e3dfee", warp0="#d3cee4",
                   dye=["#3b46b8", "#0f9384", "#dc2f5b", "#ffb400"], tag="#1c1f4a", tagink="#ffffff", shade=.20),
-    "dark": dict(ink="#f4f1ff", soft="#a9a8cc", bare="#25284f", warp0="#1b1e40",
+    "dark": dict(steel="#dfe4ff", ink="#f4f1ff", soft="#a9a8cc", bare="#25284f", warp0="#1b1e40",
                  dye=["#5f6cf0", "#14b8a0", "#ff4d78", "#ffc21f"], tag="#f4f1ff", tagink="#1c1f4a", shade=.30),
 }
 DAY_STEPS = (1, 3, 6, 10)     # contributions in a day that reach each dye
@@ -28,13 +28,33 @@ def dye(theme, n, steps, bare):
     return theme["dye"][level - 1] if level else theme[bare]
 
 
-def css(rows):
+def flight(x0, x1, tops):
+    """Keyframes for the shuttle: one pass per row, back and forth."""
+    steps = []
+    for i, y in enumerate(tops):
+        a, b, flip = (x0, x1, 1) if i % 2 else (x1, x0, -1)
+        start, end = 100 * i / len(tops), 100 * (i + 1) / len(tops)
+        steps += [(f"{start:.2f}", a, y, flip), (f"{end - .4:.2f}", b, y, flip)]
+    return steps
+
+
+SHUTTLE = ('<g class="shuttle"><path d="M-34 0Q-16 -13 6 -12T34 0Q16 13 -6 12T-34 0z" fill="#8a4b2a" stroke="#5d2f18" stroke-width="2"/>'
+           '<rect x="-13" y="-6" width="26" height="12" rx="5" fill="#ffb400"/><path d="M-7 -6v12M-1 -6v12M5 -6v12" stroke="#c77f00" stroke-width="2"/></g>')
+
+
+def css(rows, x0, x1, tops):
     shuttle = "".join(
         f".r{i}{{animation:{'ltr' if i % 2 else 'rtl'} .42s {2.3 + i * .26:.2f}s cubic-bezier(.5,0,.3,1) both}}"
         for i in range(rows))
+    fly = "".join(
+        f"{pct}%{{transform:translate({x}px,{y}px) scaleX({flip})}}" for pct, x, y, flip in flight(x0, x1, tops))
     return f"""<style>
 .line{{stroke-dasharray:1;animation:draw 2.4s ease-in-out both}}
 {shuttle}
+.shuttle{{opacity:0;animation:fly {rows * .26 + .16:.2f}s 2.3s linear}}
+@keyframes fly{{0%,100%{{opacity:1}}{fly}}}
+.twist{{animation:show .6s 2.7s both}}
+@keyframes show{{from{{opacity:0}}}}
 .tag{{transform-box:fill-box;transform-origin:50% 0;animation:swing 1.5s {2.4 + rows * .26:.2f}s both}}
 @keyframes draw{{from{{stroke-dashoffset:1}}to{{stroke-dashoffset:0}}}}
 @keyframes ltr{{from{{clip-path:inset(0 100% 0 0)}}to{{clip-path:inset(0 0 0 0)}}}}
@@ -102,7 +122,8 @@ def mess(theme, box, landing, y_cloth, thick):
         # Loop over the edge of the chart, then hang straight into the cloth.
         d += f"C{ex + 46} {ey - 26:.0f} {tx} {ey + 10:.0f} {tx} {y_cloth - 56}V{y_cloth}"
         out.append(f'<path class="line" pathLength="1" style="animation-delay:{k * .16:.2f}s" d="{d}" fill="none" '
-                   f'stroke="{theme["dye"][k]}" stroke-width="{thick}" stroke-linecap="round" stroke-linejoin="round"/>')
+                   f'stroke="{theme["dye"][k]}" stroke-width="{thick}" stroke-linecap="round" stroke-linejoin="round"/>'
+                   f'<path class="twist" d="{d}" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="{thick * .5}" stroke-dasharray="2.5 6"/>')
     return "".join(out)
 
 
@@ -129,6 +150,24 @@ def key(theme, x, y, columns, step):
     return "".join(out)
 
 
+def title(theme, x, y, size, gap):
+    """The headline, with the last word cut from the cloth itself."""
+    a, b, c, d = theme["dye"]
+    thread = size / 16
+    t = thread * 12
+    out = [f'<defs><pattern id="madras" width="{t}" height="{t}" patternUnits="userSpaceOnUse">'
+           f'<path fill="{c}" d="M0 0h{t}v{t}H0z"/><path fill="{a}" d="M0 0h{thread * 4}v{t}H0z"/>'
+           f'<path fill="{d}" d="M0 {thread * 2}h{t}v{thread * 2}H0zM{thread * 7} 0h{thread}v{t}h-{thread}z"/>'
+           f'<path fill="{a}" d="M{thread * 4} {thread * 8}h{thread * 8}v{thread}h-{thread * 8}z"/>'
+           f'<path fill="none" stroke="#05061a" stroke-opacity=".22" d="{"".join(f"M{i * thread} 0v{t}M0 {i * thread}h{t}" for i in range(12))}"/></pattern></defs>']
+    for i, line in enumerate(["Every chart", "needs a", "Legend."]):
+        cut = i == 2
+        edge = f'stroke="{theme["ink"]}" stroke-width="{size / 9:.1f}" stroke-linejoin="round" paint-order="stroke"'
+        out.append(write(line, x + (size / 20 if cut else 0), y + i * gap, size, "url(#madras)" if cut else theme["ink"], "big",
+                         extra=edge if cut else ""))
+    return "".join(out)
+
+
 def svg(w, h, label, body):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{label}">'
             f"<title>{label}</title>{body}</svg>\n")
@@ -148,25 +187,21 @@ def main():
     for name, theme in THEMES.items():
         random.seed(7)
         cx, cy = 23, 372
-        body = css(7)
-        body += write("Every chart", 20, 92, 76, theme["ink"], "big")
-        body += write("needs a", 20, 168, 76, theme["ink"], "big")
-        body += write("Legend.", 20, 244, 76, theme["ink"], "big")
+        body = css(7, cx, cx + 954, [cy + 30 * d + 15 for d in range(7)])
+        body += title(theme, 20, 92, 76, 76)
         body += write("Hi, I'm Dickson. I'm the Legend.", 22, 296, 25, theme["ink"], "bold")
         body += write("It's in my username. I checked.", 22, 326, 21, theme["soft"])
         landing = [cx + 18 * i + 9 for i in (50, 48, 46, 44)]
         body += mess(theme, (520, 40, 810, 300), landing, cy, 8)
-        body += cloth(theme, weeks, cx, cy, (18, 30), 6, "a")
+        body += cloth(theme, weeks, cx, cy, (18, 30), 6, "a") + SHUTTLE
         body += tag(theme, 800, 22, 176)
         body += key(theme, 23, 660, 5, 196)
         body += write(summary, 23, 700, 17, theme["soft"])
         (IMAGES / f"cloth-wide-{name}.svg").write_text(svg(1000, 716, label, body))
 
         random.seed(7)
-        body = css(14)
-        body += write("Every chart", 10, 56, 58, theme["ink"], "big")
-        body += write("needs a", 10, 114, 58, theme["ink"], "big")
-        body += write("Legend.", 10, 172, 58, theme["ink"], "big")
+        body = css(14, 18, 382, [top + 21 * d + 10 for top in (560, 762) for d in range(7)])
+        body += title(theme, 10, 56, 58, 58)
         body += write("Hi, I'm Dickson. I'm the Legend.", 12, 214, 22, theme["ink"], "bold")
         body += write("It's in my username. I checked.", 12, 241, 19, theme["soft"])
         half = weeks[-52:]
@@ -174,7 +209,7 @@ def main():
         landing = [x + 14 * i + 7 for i in (24, 22, 20, 18)]
         body += mess(theme, (20, 280, 290, 480), landing, 560, 7)
         body += cloth(theme, half[:26], x, 560, (14, 21), 7, "a")
-        body += cloth(theme, half[26:], x, 762, (14, 21), 7, "b", 7)
+        body += cloth(theme, half[26:], x, 762, (14, 21), 7, "b", 7) + SHUTTLE
         body += tag(theme, 222, 262, 166)
         body += key(theme, 18, 982, 2, 190)
         body += write(f"{total} contributions in a year.", 18, 1082, 17, theme["soft"])
