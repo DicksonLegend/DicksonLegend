@@ -5,9 +5,9 @@
   <img src="images/cloth-wide-light.svg" width="100%" alt="Every chart needs a Legend. Hi, I'm Dickson. A messy chart of ideas, bugs, sleep and confidence, whose lines fall into a cloth woven from my real GitHub contributions.">
 </picture>
 
-That cloth is real. Every lengthwise thread is a week of my GitHub and every crosswise thread is a day, so nobody else can wear this pattern. It re-weaves itself every night.
+That cloth is **retrieved, not generated**. Every lengthwise thread is a real week of my GitHub and every crosswise thread is a real day, so nobody else can wear this pattern. It re-weaves itself every night.
 
-I build AI that has to work outside the demo, and I'm getting ready for my first role as an **AI engineer, ML engineer, data analyst or AI analyst**.
+Most of what I build is RAG: AI that finds the right page before it opens its mouth. I'm getting ready for my first role as an **AI engineer, ML engineer, data analyst or AI analyst**.
 
 <picture>
   <source media="(max-width: 600px)" srcset="images/quote-tall.svg">
@@ -137,7 +137,7 @@ Every visitor can add to this cloth. Click a spool, press **Create** on the page
 
 I'm **Dickson E**, a final-year B.Tech student in AI and Data Science at Karunya Institute of Technology and Sciences in Coimbatore, graduating in May 2027 with a CGPA of 8.52 so far.
 
-I like the whole journey: messy data at one end, something people can actually use at the other. Most of what I build is about one question: **can you trust what the AI just told you?** So my projects cite their sources, check their own health, explain their choices, and sometimes politely refuse.
+I like the whole journey: messy data at one end, something people can actually use at the other. It all comes back to one question: **can you trust what the AI just told you?** So my projects cite their sources, check their own health, explain their choices, and sometimes politely refuse.
 
 I don't know everything yet. I do know how to find out, build it, break it, and fix it before dinner goes cold. Mostly.
 
