@@ -133,9 +133,20 @@ Every visitor can add to this cloth. Click a spool, press **Create** on the page
 </details>
 
 <details open>
+<summary><h3>So who is this Legend?</h3></summary>
+
+I'm **Dickson E**, a final-year B.Tech student in AI and Data Science at Karunya Institute of Technology and Sciences in Coimbatore, graduating in May 2027 with a CGPA of 8.52 so far.
+
+I like the whole journey: messy data at one end, something people can actually use at the other. Most of what I build is about one question: **can you trust what the AI just told you?** So my projects cite their sources, check their own health, explain their choices, and sometimes politely refuse.
+
+I don't know everything yet. I do know how to find out, build it, break it, and fix it before dinner goes cold. Mostly.
+
+</details>
+
+<details open>
 <summary><h3>Can I steal him for my team?</h3></summary>
 
-Please do. Email [dicksone2006@gmail.com](mailto:dicksone2006@gmail.com), say hi on [LinkedIn](https://www.linkedin.com/in/dickson-e), or look around [my portfolio](https://dicksone.netlify.app/).
+Please do. I'm open to internships and full-time roles. Email [dicksone2006@gmail.com](mailto:dicksone2006@gmail.com), say hi on [LinkedIn](https://www.linkedin.com/in/dickson-e), or look around [my portfolio](https://dicksone.netlify.app/).
 
 </details>
 
