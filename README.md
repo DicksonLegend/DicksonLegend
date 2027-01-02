@@ -19,7 +19,7 @@ Most of what I build is RAG: AI that finds the right page before it opens its mo
 Pull a thread and see what comes out.
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="images/role-ai-tall.svg"><img src="images/role-ai-wide.svg" width="94%" alt="An AI engineer"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="images/role-ai-tall.svg"><img src="images/role-ai-wide.svg" width="94%" align="absmiddle" alt="An AI engineer"></picture></summary>
 
 <picture><source media="(max-width: 600px)" srcset="images/patch-ai-tall.svg"><img src="images/patch-ai-wide.svg" width="100%" alt="Then you want AI that looks things up before it speaks. EduRAG: Finds the answer in your PDFs, then quizzes you on it. MedGateRAG: Shows its source, or says I don't know. AIRA: Four agents look at one business risk from four sides. Tools: RAG, LangChain, FAISS, Local LLMs, FastAPI, React."></picture>
 
@@ -28,7 +28,7 @@ See the code: [EduRAG](https://github.com/DicksonLegend/EduRAG) or [AIRA](https:
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="images/role-ml-tall.svg"><img src="images/role-ml-wide.svg" width="94%" alt="An ML engineer"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="images/role-ml-tall.svg"><img src="images/role-ml-wide.svg" width="94%" align="absmiddle" alt="An ML engineer"></picture></summary>
 
 <picture><source media="(max-width: 600px)" srcset="images/patch-ml-tall.svg"><img src="images/patch-ml-wide.svg" width="100%" alt="Then you know training the model was the easy part. ModelDoctor AI+: Diagnoses a model, scores its health and retrains it. EduRAG: Runs a 4-bit Mistral 7B on your own computer. AWS certificate: Developing Machine Learning Solutions. Tools: Scikit-learn, TensorFlow, MLflow, Docker, AWS, Python."></picture>
 
@@ -37,7 +37,7 @@ See the code: [ModelDoctor AI+](https://github.com/DicksonLegend/ModelDoctor-AI-
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="images/role-analyst-tall.svg"><img src="images/role-analyst-wide.svg" width="94%" alt="A data or AI analyst"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="images/role-analyst-tall.svg"><img src="images/role-analyst-wide.svg" width="94%" align="absmiddle" alt="A data or AI analyst"></picture></summary>
 
 <picture><source media="(max-width: 600px)" srcset="images/patch-analyst-tall.svg"><img src="images/patch-analyst-wide.svg" width="100%" alt="Then scroll up. You just read a year of my data. ModelMatch AI: Compares 30 models on price and 8 benchmarks, then explains its pick in plain English. This page: Collects, cleans and draws its own data every night. Tools: SQL, Python, Pandas, Power BI, Tableau, NumPy."></picture>
 
@@ -46,7 +46,7 @@ See it work: [try ModelMatch live](https://modelmatchai.onrender.com/) or [read 
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="images/role-nobody-tall.svg"><img src="images/role-nobody-wide.svg" width="94%" alt="Nobody, I am just looking around. Please do not pull this."></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="images/role-nobody-tall.svg"><img src="images/role-nobody-wide.svg" width="94%" align="absmiddle" alt="Nobody, I am just looking around. Please do not pull this."></picture></summary>
 
 <picture><source media="(max-width: 600px)" srcset="images/patch-nobody-tall.svg"><img src="images/patch-nobody-wide.svg" width="100%" alt="The patch comes undone. I said do not pull it. There is a bug to watch and a cloth to stitch below."></picture>
 
@@ -56,10 +56,10 @@ See it work: [try ModelMatch live](https://modelmatchai.onrender.com/) or [read 
 <summary><h3>Okay, but can he build things?</h3></summary>
 
 <p>
-<picture><img src="images/label-medgaterag.svg" width="390" alt="What if an AI doctor could say I don't know? MedGateRAG answers medical questions on a laptop, with no internet. It shows its source, and refuses when it isn't sure."></picture>
-<a href="https://github.com/DicksonLegend/EduRAG"><img src="images/label-edurag.svg" width="390" alt="Can AI teach without the internet? EduRAG answers from your PDFs, then quizzes you on them, all on your own computer. Made of Mistral 7B, FAISS, FastAPI and React."></a>
-<a href="https://github.com/DicksonLegend/ModelDoctor-AI-"><img src="images/label-modeldoctor.svg" width="390" alt="Who do sick models call? ModelDoctor AI+ finds what's wrong with an ML model, scores its health out of 100, then retrains it. Made of FastAPI, MLflow, DVC, Docker and React."></a>
-<a href="https://github.com/DicksonLegend/ModelMatch-AI"><img src="images/label-modelmatch.svg" width="390" alt="Which LLM should I marry? ModelMatch AI picks the right one for your project from 30 models and 11 providers. Made of FastAPI, React and GPT-4o."></a>
+<picture><img src="images/label-medgaterag.svg" width="410" alt="What if an AI doctor could say I don't know? MedGateRAG answers medical questions on a laptop, with no internet. It shows its source, and refuses when it isn't sure."></picture>
+<a href="https://github.com/DicksonLegend/EduRAG"><img src="images/label-edurag.svg" width="410" alt="Can AI teach without the internet? EduRAG answers from your PDFs, then quizzes you on them, all on your own computer. Made of Mistral 7B, FAISS, FastAPI and React."></a>
+<a href="https://github.com/DicksonLegend/ModelDoctor-AI-"><img src="images/label-modeldoctor.svg" width="410" alt="Who do sick models call? ModelDoctor AI+ finds what's wrong with an ML model, scores its health out of 100, then retrains it. Made of FastAPI, MLflow, DVC, Docker and React."></a>
+<a href="https://github.com/DicksonLegend/ModelMatch-AI"><img src="images/label-modelmatch.svg" width="410" alt="Which LLM should I marry? ModelMatch AI picks the right one for your project from 30 models and 11 providers. Made of FastAPI, React and GPT-4o."></a>
 </p>
 
 Tap a label to open its code, or [try ModelMatch live](https://modelmatchai.onrender.com/) (give it a minute to wake up). MedGateRAG is still private. It's a research project, not medical advice.
@@ -101,10 +101,7 @@ Every visitor can add to this cloth. Click a spool, press **Create** on the page
   <img src="images/visitors-light.svg" width="600" alt="The cloth that visitors have stitched together so far.">
 </picture>
 
-<a href="https://github.com/DicksonLegend/DicksonLegend/issues/new?title=stitch%3A%20indigo&body=Just%20press%20the%20create%20button.%20Your%20indigo%20stitch%20will%20appear%20on%20my%20profile%20in%20a%20few%20minutes."><img src="images/spool-indigo.svg" width="76" alt="Add an indigo stitch"></a>
-<a href="https://github.com/DicksonLegend/DicksonLegend/issues/new?title=stitch%3A%20leaf&body=Just%20press%20the%20create%20button.%20Your%20leaf%20stitch%20will%20appear%20on%20my%20profile%20in%20a%20few%20minutes."><img src="images/spool-leaf.svg" width="76" alt="Add a leaf stitch"></a>
-<a href="https://github.com/DicksonLegend/DicksonLegend/issues/new?title=stitch%3A%20madder&body=Just%20press%20the%20create%20button.%20Your%20madder%20stitch%20will%20appear%20on%20my%20profile%20in%20a%20few%20minutes."><img src="images/spool-madder.svg" width="76" alt="Add a madder stitch"></a>
-<a href="https://github.com/DicksonLegend/DicksonLegend/issues/new?title=stitch%3A%20turmeric&body=Just%20press%20the%20create%20button.%20Your%20turmeric%20stitch%20will%20appear%20on%20my%20profile%20in%20a%20few%20minutes."><img src="images/spool-turmeric.svg" width="76" alt="Add a turmeric stitch"></a>
+<a href="https://github.com/DicksonLegend/DicksonLegend/issues/new?title=stitch%3A%20indigo&body=Just%20press%20the%20create%20button.%20Your%20indigo%20stitch%20will%20appear%20on%20my%20profile%20in%20a%20few%20minutes."><img src="images/spool-indigo.svg" width="76" alt="Add an indigo stitch"></a> <a href="https://github.com/DicksonLegend/DicksonLegend/issues/new?title=stitch%3A%20leaf&body=Just%20press%20the%20create%20button.%20Your%20leaf%20stitch%20will%20appear%20on%20my%20profile%20in%20a%20few%20minutes."><img src="images/spool-leaf.svg" width="76" alt="Add a leaf stitch"></a> <a href="https://github.com/DicksonLegend/DicksonLegend/issues/new?title=stitch%3A%20madder&body=Just%20press%20the%20create%20button.%20Your%20madder%20stitch%20will%20appear%20on%20my%20profile%20in%20a%20few%20minutes."><img src="images/spool-madder.svg" width="76" alt="Add a madder stitch"></a> <a href="https://github.com/DicksonLegend/DicksonLegend/issues/new?title=stitch%3A%20turmeric&body=Just%20press%20the%20create%20button.%20Your%20turmeric%20stitch%20will%20appear%20on%20my%20profile%20in%20a%20few%20minutes."><img src="images/spool-turmeric.svg" width="76" alt="Add a turmeric stitch"></a>
 
 <details>
 <summary><h3>What's in his sewing box?</h3></summary>
