@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: cloth
+  queue: max
+
 jobs:
   weave:
     runs-on: ubuntu-latest
@@ -19,8 +23,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - run: pip install fonttools==4.69.1
-      - run: python loom/weave.py
+      - run: pip install -r loom/requirements.txt
+      - run: python loom/weave.py && python loom/chase.py
       - name: Save the new cloth
         run: |
           git config user.name "github-actions[bot]"
