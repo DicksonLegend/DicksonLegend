@@ -16,50 +16,39 @@ Most of what I build is RAG: AI that finds the right page before it opens its mo
 
 ### What are you hiring for?
 
-Pick one. The page will make its case.
+Pull a thread and see what comes out.
 
 <details>
-<summary><b>An AI engineer</b></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="images/role-ai-tall.svg"><img src="images/role-ai-wide.svg" width="94%" alt="An AI engineer"></picture></summary>
 
-> Then you want someone who has made an LLM behave without a data centre behind it.
+<picture><source media="(max-width: 600px)" srcset="images/patch-ai-tall.svg"><img src="images/patch-ai-wide.svg" width="100%" alt="Then you want AI that looks things up before it speaks. EduRAG: Finds the answer in your PDFs, then quizzes you on it. MedGateRAG: Shows its source, or says I don't know. AIRA: Four agents look at one business risk from four sides. Tools: RAG, LangChain, FAISS, Local LLMs, FastAPI, React."></picture>
 
-- **EduRAG** runs Mistral 7B on your own computer and answers from your PDFs.
-- **MedGateRAG** would rather say "I don't know" than guess about medicine.
-- **AIRA** gets four Gemini agents to look at one business risk from four sides.
-
-Tools I'd bring: RAG, LangChain, FAISS, local LLMs, FastAPI, React.
+See the code: [EduRAG](https://github.com/DicksonLegend/EduRAG) or [AIRA](https://github.com/DicksonLegend/AIRA). MedGateRAG is still private.
 
 </details>
 
 <details>
-<summary><b>An ML engineer</b></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="images/role-ml-tall.svg"><img src="images/role-ml-wide.svg" width="94%" alt="An ML engineer"></picture></summary>
 
-> Then you already know training the model was the easy part.
+<picture><source media="(max-width: 600px)" srcset="images/patch-ml-tall.svg"><img src="images/patch-ml-wide.svg" width="100%" alt="Then you know training the model was the easy part. ModelDoctor AI+: Diagnoses a model, scores its health and retrains it. EduRAG: Runs a 4-bit Mistral 7B on your own computer. AWS certificate: Developing Machine Learning Solutions. Tools: Scikit-learn, TensorFlow, MLflow, Docker, AWS, Python."></picture>
 
-- **ModelDoctor AI+** diagnoses a model, scores its health, retrains it and keeps every version to compare.
-- It ships in Docker, with each run tracked in MLflow.
-- I've earned the AWS certificate for Developing Machine Learning Solutions.
-
-Tools I'd bring: Scikit-learn, TensorFlow, MLflow, Docker, AWS, Python.
+See the code: [ModelDoctor AI+](https://github.com/DicksonLegend/ModelDoctor-AI-) or [EduRAG](https://github.com/DicksonLegend/EduRAG).
 
 </details>
 
 <details>
-<summary><b>A data analyst or AI analyst</b></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="images/role-analyst-tall.svg"><img src="images/role-analyst-wide.svg" width="94%" alt="A data or AI analyst"></picture></summary>
 
-> Then scroll back up. I turned a year of commits into something you stopped to look at.
+<picture><source media="(max-width: 600px)" srcset="images/patch-analyst-tall.svg"><img src="images/patch-analyst-wide.svg" width="100%" alt="Then scroll up. You just read a year of my data. ModelMatch AI: Compares 30 models on price and 8 benchmarks, then explains its pick in plain English. This page: Collects, cleans and draws its own data every night. Tools: SQL, Python, Pandas, Power BI, Tableau, NumPy."></picture>
 
-- **ModelMatch AI** lines up 30 models by price and 8 benchmarks, then explains the choice in plain English.
-- **This page** reads, cleans and draws its own data every night.
-
-Tools I'd bring: SQL, Python, Pandas, NumPy, Power BI, Tableau, Matplotlib.
+See it work: [try ModelMatch live](https://modelmatchai.onrender.com/) or [read how this page draws itself](loom/weave.py).
 
 </details>
 
 <details>
-<summary><b>Nobody, I'm just looking around</b></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="images/role-nobody-tall.svg"><img src="images/role-nobody-wide.svg" width="94%" alt="Nobody, I am just looking around. Please do not pull this."></picture></summary>
 
-> The best kind of visitor. There's a bug to watch and a cloth to stitch further down.
+<picture><source media="(max-width: 600px)" srcset="images/patch-nobody-tall.svg"><img src="images/patch-nobody-wide.svg" width="100%" alt="The patch comes undone. I said do not pull it. There is a bug to watch and a cloth to stitch below."></picture>
 
 </details>
 
