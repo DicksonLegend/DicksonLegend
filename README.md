@@ -7,7 +7,12 @@
 
 That cloth is real. Every lengthwise thread is a week of my GitHub and every crosswise thread is a day, so nobody else can wear this pattern. It re-weaves itself every night.
 
-I study AI and Data Science at Karunya Institute of Technology and Sciences. I like models that run on ordinary laptops, and I'm **looking for an internship**. Go on, ask me something.
+I build AI that has to work outside the demo, and I'm getting ready for my first role as an **AI engineer, ML engineer, data analyst or AI analyst**.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="images/quote-tall.svg">
+  <img src="images/quote-wide.svg" width="100%" alt="Hand me the chart nobody can read. I'll be the Legend.">
+</picture>
 
 <details open>
 <summary><h3>Okay, but can he build things?</h3></summary>
