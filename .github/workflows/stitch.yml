@@ -1,0 +1,45 @@
+name: Add a visitor's stitch
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+# One needle, one cloth: stitches wait their turn.
+concurrency:
+  group: cloth
+  queue: max
+
+jobs:
+  stitch:
+    if: startsWith(github.event.issue.title, 'stitch:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r loom/requirements.txt
+      - name: Stitch
+        env:
+          TITLE: ${{ github.event.issue.title }}
+          VISITOR: ${{ github.event.issue.user.login }}
+          REPLY: ${{ runner.temp }}/reply.txt
+        run: python loom/visitors.py
+      - name: Save the cloth
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add loom/visitors.json images/visitors-*.svg
+          git diff --cached --quiet || (git commit -m "Add a visitor's stitch" && git pull --rebase && git push)
+      - name: Say thank you
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY" --comment "$(cat "$RUNNER_TEMP/reply.txt")"
