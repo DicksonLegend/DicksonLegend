@@ -120,15 +120,15 @@ Every visitor can add to this cloth. Click a spool, press **Create** on the page
 <details>
 <summary><h3>What's in his sewing box?</h3></summary>
 
-<img src="images/swatch-data.svg" width="18" alt=""> **Reading the data:** Python, Pandas, NumPy, Matplotlib, SQL, Power BI, Tableau
+<img src="images/swatch-data.svg" width="18" alt=""> **Reading the data:** Python, SQL, Pandas, NumPy, Matplotlib, Power BI, Tableau
 
-<img src="images/swatch-models.svg" width="18" alt=""> **Teaching the models:** machine learning, NLP, RAG, local LLMs, FAISS, MLflow
+<img src="images/swatch-models.svg" width="18" alt=""> **Teaching the models:** Scikit-learn, TensorFlow, LangChain, RAG, FAISS, local LLMs
 
-<img src="images/swatch-apps.svg" width="18" alt=""> **Making it usable:** FastAPI, Flask, Streamlit, React, JavaScript, MongoDB, PostgreSQL
+<img src="images/swatch-apps.svg" width="18" alt=""> **Making it usable:** FastAPI, Flask, React, JavaScript, Java, MongoDB
 
-<img src="images/swatch-tools.svg" width="18" alt=""> **Holding it together:** Git, Docker, Jupyter, VS Code
+<img src="images/swatch-tools.svg" width="18" alt=""> **Holding it together:** Git, Docker, MLflow, AWS, Render, Jupyter, VS Code
 
-Certificates: Power BI, Tableau, MongoDB for Developers, Data Analysis using Python, Generative AI and Prompt Engineering.
+**Certificates:** Microsoft Azure AI Fundamentals, AWS Developing Machine Learning Solutions, AWS Academy Microservices and CI/CD Pipeline Builder, and MongoDB Building GenAI Apps.
 
 </details>
 
