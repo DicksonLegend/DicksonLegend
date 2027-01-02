@@ -1,11 +1,14 @@
 name: Weave the cloth
 
-# Redraws the cloth from the latest contributions once a day.
+# Redraws the cloth from the latest contributions once a day, and when the loom changes.
 # If GitHub's page can't be read, the run stops and the last pictures stay up.
 on:
   schedule:
     - cron: "17 20 * * *"   # 1:47 AM in India
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["loom/**", ".github/workflows/weave.yml"]
 
 permissions:
   contents: write
