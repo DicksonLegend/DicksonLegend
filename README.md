@@ -88,11 +88,18 @@ There's also a small one, [AIRA](https://github.com/DicksonLegend/AIRA), where f
   <img src="images/chase-wide-light.svg" width="100%" alt="A bug eats its way through my real contribution graph while a needle follows and sews every square back.">
 </picture>
 
-<details>
-<summary><h3>What has he broken?</h3></summary>
+<details open>
+<summary><h3>What if something breaks?</h3></summary>
 
-- **This page.** The old version borrowed its stats from someone else's server. The server gave up, and my profile greeted visitors with two error boxes. Now I weave my own.
-- **This page, again.** On 18 January 2026 I pushed "Fixed errors" six times in about 80 minutes. The first five were optimistic.
+| What broke | What I did about it |
+|---|---|
+| My old profile borrowed its stats from someone else's server. It gave up and left two error boxes. | Built my own loom. Nothing on this page needs a stats server now. |
+| I pushed "Fixed errors" six times in one afternoon. The first five were optimistic. | Now each commit says what it changed. |
+| AI sounds just as sure when it's wrong. | Built MedGateRAG to check its evidence, and to refuse when it isn't sure. |
+| Good models usually expect a big GPU and a cloud bill. | Shrank the problem until it ran on a laptop. |
+| Choosing between 30 LLMs was giving people headaches. | Built ModelMatch AI, and let it do the arguing. |
+
+**Bugs get one free bite. After that, they're material.**
 
 </details>
 
