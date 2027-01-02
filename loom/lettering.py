@@ -11,11 +11,13 @@ FONTS = pathlib.Path(__file__).parent / "fonts"
 
 @functools.cache
 def _font(name):
-    if name == "big":
+    if name == "big":  # only for the headline and the quote
         font, where = TTFont(FONTS / "Coiny-Regular.ttf"), {}
     else:
-        font, where = TTFont(FONTS / "Catamaran.ttf"), {"wght": {"body": 500, "bold": 800}[name]}
-    return font.getGlyphSet(location=where), font.getBestCmap(), font["head"].unitsPerEm
+        font, where = TTFont(FONTS / "AnekLatin.ttf"), {"wght": {"body": 430, "bold": 650, "head": 720}[name], "wdth": 100}
+    letters = dict(font.getBestCmap())
+    letters[0xA0] = letters[0x20]
+    return font.getGlyphSet(location=where), letters, font["head"].unitsPerEm
 
 
 def width(text, size, font="body"):
@@ -37,7 +39,7 @@ def write(text, x, y, size, fill, font="body", anchor="start", extra=""):
 
 def wrap(text, size, limit, font="body"):
     lines = [""]
-    for word in text.split():
+    for word in text.split(" "):  # a no-break space keeps its words together
         trial = f"{lines[-1]} {word}".strip()
         if width(trial, size, font) <= limit:
             lines[-1] = trial
