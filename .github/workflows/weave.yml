@@ -1,0 +1,29 @@
+name: Weave the cloth
+
+# Redraws the cloth from the latest contributions once a day.
+# If GitHub's page can't be read, the run stops and the last pictures stay up.
+on:
+  schedule:
+    - cron: "17 20 * * *"   # 1:47 AM in India
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  weave:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install fonttools==4.69.1
+      - run: python loom/weave.py
+      - name: Save the new cloth
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images
+          git diff --cached --quiet || (git commit -m "Weave today's contributions" && git pull --rebase && git push)
