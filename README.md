@@ -79,6 +79,15 @@ There's also a small one, [AIRA](https://github.com/DicksonLegend/AIRA), where f
 
 </details>
 
+### Who's winning, me or the bugs?
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/chase-tall-dark.svg">
+  <source media="(max-width: 600px)" srcset="images/chase-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="images/chase-wide-dark.svg">
+  <img src="images/chase-wide-light.svg" width="100%" alt="A bug eats its way through my real contribution graph while a needle follows and sews every square back.">
+</picture>
+
 <details>
 <summary><h3>What has he broken?</h3></summary>
 
