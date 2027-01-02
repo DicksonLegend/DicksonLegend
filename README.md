@@ -32,3 +32,18 @@ There's also a small one, [AIRA](https://github.com/DicksonLegend/AIRA), where f
 - **This page, again.** On 18 January 2026 I pushed "Fixed errors" six times in about 80 minutes. The first five were optimistic.
 
 </details>
+
+<details>
+<summary><h3>What's in his sewing box?</h3></summary>
+
+<img src="images/swatch-data.svg" width="18" alt=""> **Reading the data:** Python, Pandas, NumPy, Matplotlib, SQL, Power BI, Tableau
+
+<img src="images/swatch-models.svg" width="18" alt=""> **Teaching the models:** machine learning, NLP, RAG, local LLMs, FAISS, MLflow
+
+<img src="images/swatch-apps.svg" width="18" alt=""> **Making it usable:** FastAPI, Flask, Streamlit, React, JavaScript, MongoDB, PostgreSQL
+
+<img src="images/swatch-tools.svg" width="18" alt=""> **Holding it together:** Git, Docker, Jupyter, VS Code
+
+Certificates: Power BI, Tableau, MongoDB for Developers, Data Analysis using Python, Generative AI and Prompt Engineering.
+
+</details>
