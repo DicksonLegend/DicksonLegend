@@ -47,3 +47,10 @@ There's also a small one, [AIRA](https://github.com/DicksonLegend/AIRA), where f
 Certificates: Power BI, Tableau, MongoDB for Developers, Data Analysis using Python, Generative AI and Prompt Engineering.
 
 </details>
+
+<details open>
+<summary><h3>Can I steal him for my team?</h3></summary>
+
+Please do. Email [dicksone2006@gmail.com](mailto:dicksone2006@gmail.com), say hi on [LinkedIn](https://www.linkedin.com/in/dickson-e), or look around [my portfolio](https://dicksone.netlify.app/).
+
+</details>
