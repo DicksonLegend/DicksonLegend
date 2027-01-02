@@ -103,6 +103,20 @@ There's also a small one, [AIRA](https://github.com/DicksonLegend/AIRA), where f
 
 </details>
 
+### Leave a stitch
+
+Every visitor can add to this cloth. Click a spool, press **Create** on the page that opens, and your stitch appears here in a few minutes. You get one a day.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/visitors-dark.svg">
+  <img src="images/visitors-light.svg" width="600" alt="The cloth that visitors have stitched together so far.">
+</picture>
+
+<a href="https://github.com/DicksonLegend/DicksonLegend/issues/new?title=stitch%3A%20indigo&body=Just%20press%20the%20create%20button.%20Your%20indigo%20stitch%20will%20appear%20on%20my%20profile%20in%20a%20few%20minutes."><img src="images/spool-indigo.svg" width="76" alt="Add an indigo stitch"></a>
+<a href="https://github.com/DicksonLegend/DicksonLegend/issues/new?title=stitch%3A%20leaf&body=Just%20press%20the%20create%20button.%20Your%20leaf%20stitch%20will%20appear%20on%20my%20profile%20in%20a%20few%20minutes."><img src="images/spool-leaf.svg" width="76" alt="Add a leaf stitch"></a>
+<a href="https://github.com/DicksonLegend/DicksonLegend/issues/new?title=stitch%3A%20madder&body=Just%20press%20the%20create%20button.%20Your%20madder%20stitch%20will%20appear%20on%20my%20profile%20in%20a%20few%20minutes."><img src="images/spool-madder.svg" width="76" alt="Add a madder stitch"></a>
+<a href="https://github.com/DicksonLegend/DicksonLegend/issues/new?title=stitch%3A%20turmeric&body=Just%20press%20the%20create%20button.%20Your%20turmeric%20stitch%20will%20appear%20on%20my%20profile%20in%20a%20few%20minutes."><img src="images/spool-turmeric.svg" width="76" alt="Add a turmeric stitch"></a>
+
 <details>
 <summary><h3>What's in his sewing box?</h3></summary>
 
