@@ -14,6 +14,55 @@ I build AI that has to work outside the demo, and I'm getting ready for my first
   <img src="images/quote-wide.svg" width="100%" alt="Hand me the chart nobody can read. I'll be the Legend.">
 </picture>
 
+### What are you hiring for?
+
+Pick one. The page will make its case.
+
+<details>
+<summary><b>An AI engineer</b></summary>
+
+> Then you want someone who has made an LLM behave without a data centre behind it.
+
+- **EduRAG** runs Mistral 7B on your own computer and answers from your PDFs.
+- **MedGateRAG** would rather say "I don't know" than guess about medicine.
+- **AIRA** gets four Gemini agents to look at one business risk from four sides.
+
+Tools I'd bring: RAG, LangChain, FAISS, local LLMs, FastAPI, React.
+
+</details>
+
+<details>
+<summary><b>An ML engineer</b></summary>
+
+> Then you already know training the model was the easy part.
+
+- **ModelDoctor AI+** diagnoses a model, scores its health, retrains it and keeps every version to compare.
+- It ships in Docker, with each run tracked in MLflow.
+- I've earned the AWS certificate for Developing Machine Learning Solutions.
+
+Tools I'd bring: Scikit-learn, TensorFlow, MLflow, Docker, AWS, Python.
+
+</details>
+
+<details>
+<summary><b>A data analyst or AI analyst</b></summary>
+
+> Then scroll back up. I turned a year of commits into something you stopped to look at.
+
+- **ModelMatch AI** lines up 30 models by price and 8 benchmarks, then explains the choice in plain English.
+- **This page** reads, cleans and draws its own data every night.
+
+Tools I'd bring: SQL, Python, Pandas, NumPy, Power BI, Tableau, Matplotlib.
+
+</details>
+
+<details>
+<summary><b>Nobody, I'm just looking around</b></summary>
+
+> The best kind of visitor. There's a bug to watch and a cloth to stitch further down.
+
+</details>
+
 <details open>
 <summary><h3>Okay, but can he build things?</h3></summary>
 
