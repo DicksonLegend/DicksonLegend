@@ -54,3 +54,9 @@ Certificates: Power BI, Tableau, MongoDB for Developers, Data Analysis using Pyt
 Please do. Email [dicksone2006@gmail.com](mailto:dicksone2006@gmail.com), say hi on [LinkedIn](https://www.linkedin.com/in/dickson-e), or look around [my portfolio](https://dicksone.netlify.app/).
 
 </details>
+
+<br>
+
+<img src="images/hem.svg" width="100%" alt="">
+
+**You read the whole chart.** Most people only look at the colours.
