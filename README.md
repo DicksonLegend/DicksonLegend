@@ -8,3 +8,19 @@
 That cloth is real. Every lengthwise thread is a week of my GitHub and every crosswise thread is a day, so nobody else can wear this pattern. It re-weaves itself every night.
 
 I study AI and Data Science at Karunya Institute of Technology and Sciences. I like models that run on ordinary laptops, and I'm **looking for an internship**. Go on, ask me something.
+
+<details open>
+<summary><h3>Okay, but can he build things?</h3></summary>
+
+<p>
+<picture><img src="images/label-medgaterag.svg" width="390" alt="What if an AI doctor could say I don't know? MedGateRAG answers medical questions on a laptop, with no internet. It shows its source, and refuses when it isn't sure."></picture>
+<a href="https://github.com/DicksonLegend/EduRAG"><img src="images/label-edurag.svg" width="390" alt="Can AI teach without the internet? EduRAG answers from your PDFs, then quizzes you on them, all on your own computer. Made of Mistral 7B, FAISS, FastAPI and React."></a>
+<a href="https://github.com/DicksonLegend/ModelDoctor-AI-"><img src="images/label-modeldoctor.svg" width="390" alt="Who do sick models call? ModelDoctor AI+ finds what's wrong with an ML model, scores its health out of 100, then retrains it. Made of FastAPI, MLflow, DVC, Docker and React."></a>
+<a href="https://github.com/DicksonLegend/ModelMatch-AI"><img src="images/label-modelmatch.svg" width="390" alt="Which LLM should I marry? ModelMatch AI picks the right one for your project from 30 models and 11 providers. Made of FastAPI, React and GPT-4o."></a>
+</p>
+
+Tap a label to open its code, or [try ModelMatch live](https://modelmatchai.onrender.com/) (give it a minute to wake up). MedGateRAG is still private. It's a research project, not medical advice.
+
+There's also a small one, [AIRA](https://github.com/DicksonLegend/AIRA), where four AI agents for finance, law, markets and society argue about your business risk so you don't have to.
+
+</details>
