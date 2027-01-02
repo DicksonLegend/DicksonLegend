@@ -146,7 +146,7 @@ I don't know everything yet. I do know how to find out, build it, break it, and 
 <details open>
 <summary><h3>Can I steal him for my team?</h3></summary>
 
-Please do. I'm open to internships and full-time roles. Email [dicksone2006@gmail.com](mailto:dicksone2006@gmail.com), say hi on [LinkedIn](https://www.linkedin.com/in/dickson-e), or look around [my portfolio](https://dicksone.netlify.app/).
+Please do. I'm open to internships. Email [dicksone2006@gmail.com](mailto:dicksone2006@gmail.com), say hi on [LinkedIn](https://www.linkedin.com/in/dickson-e), or look around [my portfolio](https://dicksone.netlify.app/).
 
 </details>
 
