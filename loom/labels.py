@@ -1,5 +1,5 @@
 """Sews the project labels, the toolbox swatches and the hem. Run: python loom/labels.py"""
-from lettering import wrap, write
+from lettering import width, wrap, write
 from weave import IMAGES, svg
 
 # Cross-stitch pictures, one character per stitch.
@@ -68,7 +68,41 @@ def label(p):
     return svg(400, 276, f"{p['ask']} {p['name']}. {p['what']} {p['made']}.", "".join(out))
 
 
+def quote(wide):
+    """The dare. One bright band that works on light and dark pages."""
+    ink, band, pop = "#1c1f4a", "#ffb400", "#c8244e"
+    lines = ["Hand me the chart", "nobody can read.", "I\u2019ll be the Legend."] if not wide else ["Hand me the chart nobody can read.", "I\u2019ll be the Legend."]
+    w, h, size, x, y, gap = (1000, 220, 46, 52, 92, 66) if wide else (400, 232, 35, 26, 72, 50)
+    body = (f'<rect width="{w}" height="{h}" rx="7" fill="{band}"/>'
+            f'<rect x="9" y="9" width="{w - 18}" height="{h - 18}" rx="3" fill="none" stroke="{ink}" stroke-width="2.4" stroke-dasharray="9 6"/>')
+    for i, line in enumerate(lines):
+        body += write(line, x, y + i * gap, size, ink, "big")
+    end = x + width(lines[-1], size, "big")
+    base = y + (len(lines) - 1) * gap + size * .42
+    # A needle that has just finished underlining the last line.
+    waves = "".join(f"q{9} {-9 if i % 2 else 9} 18 0" for i in range(int((end - x) // 18)))
+    stop = x + int((end - x) // 18) * 18
+    body += (f'<path d="M{x} {base:.1f}{waves}" fill="none" stroke="{pop}" stroke-width="5" stroke-linecap="round"/>'
+             + (f'<g transform="translate({stop + 34} {base:.1f})"><path d="M-34 0h12" stroke="{pop}" stroke-width="5"/><path d="M-30 0Q-30 -6 -20 -5L44 0L-20 5Q-30 6 -30 0z" fill="#fff" stroke="{ink}" stroke-width="2"/></g>' if wide else ""))
+    return svg(w, h, " ".join(lines), body)
+
+
+def spool(name, colour, ink):
+    """A reel of thread. Visitors click one to add a stitch."""
+    turns = "".join(f"M12 {32 + i * 7}q48 9 96 0" for i in range(9))
+    body = (f'<path d="M12 22h96v72H12z" fill="{colour}"/><path d="{turns}" stroke="#05061a" stroke-opacity=".2" stroke-width="2" fill="none"/>'
+            '<rect x="2" y="6" width="116" height="18" rx="7" fill="#c98a55"/><rect x="2" y="92" width="116" height="18" rx="7" fill="#c98a55"/>'
+            '<path d="M8 20h104M8 106h104" stroke="#8a4b2a" stroke-width="2.5" stroke-linecap="round"/>'
+            + write(name, 60, 64, 20, ink, "bold", "middle"))
+    return svg(120, 116, f"A spool of {name.lower()} thread", body)
+
+
 def main():
+    (IMAGES / "quote-wide.svg").write_text(quote(True))
+    (IMAGES / "quote-tall.svg").write_text(quote(False))
+    for name, colour, ink in [("Indigo", "#3b46b8", "#ffffff"), ("Leaf", "#0b776b", "#ffffff"),
+                              ("Madder", "#c8244e", "#ffffff"), ("Turmeric", "#ffb400", "#1c1f4a")]:
+        (IMAGES / f"spool-{name.lower()}.svg").write_text(spool(name, colour, ink))
     for p in PROJECTS:
         (IMAGES / f"label-{p['file']}.svg").write_text(label(p))
     for name, (a, b) in SWATCHES.items():
