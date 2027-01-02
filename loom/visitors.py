@@ -6,9 +6,10 @@ import datetime as dt
 import json
 import os
 import pathlib
-import random
 import re
 
+import fabric
+from chase import board
 from lettering import write
 from weave import IMAGES, THEMES, svg
 
@@ -33,24 +34,21 @@ def add(book, title, visitor, today):
 
 def draw(theme, book):
     shown = book[-(len(book) % FULL or FULL):] if book else []
-    size, left, top = 28, 20, 66
-    out = []
+    size, left, top = 28, 20, 62
+    w, h = COLUMNS * size, ROWS * size
+    r = fabric.rng(3)
+    out = [fabric.defs(still=False), board(theme, left, top, w, h, size / 2, "v")]
     count = f"{len(book)} stitch" + ("" if len(book) == 1 else "es")
-    out.append(write(count, 20, 40, 29, theme["ink"], "big"))
+    out.append(write(count, 20, 40, 29, theme["ink"], "head"))
     note = f"Latest by {book[-1]['by']}" if book else "Yours could be the first"
-    out.append(write(note, 580, 39, 19, theme["soft"], "body", "end"))
-    rng = random.Random(3)
-    for i in range(FULL):
+    out.append(write(note, 580, 39, 21, theme["soft"], "body", "end"))
+    for i in range(min(len(shown) + 1, FULL)):
         x, y = left + i % COLUMNS * size, top + i // COLUMNS * size
-        out.append(f'<rect x="{x + 1}" y="{y + 1}" width="{size - 2}" height="{size - 2}" rx="3" fill="{theme["bare"]}"/>')
-        # Hand sewing is never quite straight.
-        a, b, c, d = (rng.uniform(-1.6, 1.6) for _ in range(4))
         if i < len(shown):
-            colour = theme["dye"][THREADS.index(shown[i]["thread"])]
-            out.append(f'<path d="M{x + 7 + a:.1f} {y + 7 + b:.1f}L{x + 21 + c:.1f} {y + 21 + d:.1f}M{x + 21 + b:.1f} {y + 7 + c:.1f}L{x + 7 + d:.1f} {y + 21 + a:.1f}" stroke="{colour}" stroke-width="6" stroke-linecap="round"/>')
-        elif i == len(shown):
-            out.append(f'<rect x="{x + 2.5}" y="{y + 2.5}" width="{size - 5}" height="{size - 5}" rx="3" fill="none" stroke="{theme["dye"][3]}" stroke-width="3" stroke-dasharray="5 4"/>')
-    return svg(600, top + ROWS * size + 12, f"The visitors' cloth: {count} so far. {note}.", "".join(out))
+            out.append(fabric.crosses(r, [(x + 6, y + 6)], 16, theme["dye"][THREADS.index(shown[i]["thread"])], 5.4))
+        else:
+            out.append(fabric.border(r, x, y, size, size, theme["dye"][3], 3.5, long=5, gap=3.5, width=2))
+    return svg(566, top + h + 8, f"The visitors' cloth: {count} so far. {note}.", "".join(out), 17)
 
 
 def main():
