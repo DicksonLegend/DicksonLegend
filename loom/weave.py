@@ -190,7 +190,7 @@ def main():
         body = css(7, cx, cx + 954, [cy + 30 * d + 15 for d in range(7)])
         body += title(theme, 20, 92, 76, 76)
         body += write("Hi, I'm Dickson. I'm the Legend.", 22, 296, 25, theme["ink"], "bold")
-        body += write("It's in my username. I checked.", 22, 326, 21, theme["soft"])
+        body += write("Most AI guesses. Mine looks it up first.", 22, 326, 21, theme["soft"])
         landing = [cx + 18 * i + 9 for i in (50, 48, 46, 44)]
         body += mess(theme, (520, 40, 810, 300), landing, cy, 8)
         body += cloth(theme, weeks, cx, cy, (18, 30), 6, "a") + SHUTTLE
@@ -203,7 +203,7 @@ def main():
         body = css(14, 18, 382, [top + 21 * d + 10 for top in (560, 762) for d in range(7)])
         body += title(theme, 10, 56, 58, 58)
         body += write("Hi, I'm Dickson. I'm the Legend.", 12, 214, 22, theme["ink"], "bold")
-        body += write("It's in my username. I checked.", 12, 241, 19, theme["soft"])
+        body += write("Most AI guesses. Mine looks it up first.", 12, 241, 19, theme["soft"])
         half = weeks[-52:]
         x = 18
         landing = [x + 14 * i + 7 for i in (24, 22, 20, 18)]
