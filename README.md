@@ -24,3 +24,11 @@ Tap a label to open its code, or [try ModelMatch live](https://modelmatchai.onre
 There's also a small one, [AIRA](https://github.com/DicksonLegend/AIRA), where four AI agents for finance, law, markets and society argue about your business risk so you don't have to.
 
 </details>
+
+<details>
+<summary><h3>What has he broken?</h3></summary>
+
+- **This page.** The old version borrowed its stats from someone else's server. The server gave up, and my profile greeted visitors with two error boxes. Now I weave my own.
+- **This page, again.** On 18 January 2026 I pushed "Fixed errors" six times in about 80 minutes. The first five were optimistic.
+
+</details>
